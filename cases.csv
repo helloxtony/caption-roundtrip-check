@@ -1,0 +1,7 @@
+case,source,export,expected
+leading_zero,0042,42,possible_zero_loss
+composition,U+00E9,U+0065 U+0301,nfc_equivalent
+spacing,U+0020,U+00A0,text_changed
+lookalikes,U+0061,U+0430,text_changed
+literal_comma,"Tea, no sugar","Tea, no sugar",unchanged
+quote,"Say ""hi""","Say ""hi""",unchanged
